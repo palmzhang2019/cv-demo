@@ -11,6 +11,18 @@ mediapipe:
   min_detection_confidence: 0.7
   min_tracking_confidence: 0.6
 
+gestures:
+  stable_frames: 5
+  wave_window_frames: 12
+  wave_min_dx: 0.12
+  wave_max_dy: 0.15
+  wave_cooldown_seconds: 1.0
+  palm_open_min_extended_fingers: 4
+  fist_max_extended_fingers: 1
+  no_hand_latch_reset_seconds: 0.5
+  debug_overlay: true
+  wave_debug: true
+
 debug:
   show_landmarks: true
-  print_coords_every_n_frames: 10
+  print_coords_every_n_frames: 30
